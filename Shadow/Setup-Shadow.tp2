@@ -1,0 +1,148 @@
+// 备份文件夹
+BACKUP ~Shadow\backup~
+
+// 信息反馈 
+AUTHOR ~yiyayiya17@hotmail.com~
+
+// 语言选择 
+LANGUAGE ~Chinese(Simplified)~ ~chs~ ~Shadow\chs\setup.tra~ 
+
+
+BEGIN @1 
+
+// Shadow Kit 
+ADD_KIT ~Shadow~ 
+
+// 职业适用武器类型   小型剑 大型剑 重击型武器 远程武器 弓类 带刺类 斧 矛
+~Shadow               1      1      1          1        1    1      1  1~
+
+// 职业武器熟练
+~Shadow       5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 2 2 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+
+// 属性要求           力量    敏捷    体质    智力    智慧    魅力
+~Shadow               0       17      0       15      17      17~
+// 属性奖励
+~Shadow               -1      2       -2      0       0       2~
+// 被转职要求
+~Shadow               0       0       0       0       0       0~
+// 转职要求
+~Shadow               0       0       0       0       0       0~
+
+// 职业阵营           守序善良 守序中立 守序邪恶 中立善良 绝对中立 中立邪恶 叛逆善良 叛逆中立 叛逆邪恶
+~Shadow               0        0        0        0        0        0        1        1        1~
+
+// 可转职             战士    牧师    法师    盗贼    德鲁伊  游侠
+~Shadow               0       0       0       0       0       0~
+
+// 职业技能文件位置
+~Shadow\2da\CLABTHSD.2DA~
+
+// 适用种族2DA
+~K_T_H K_T_E K_T_HE~
+
+// 职业禁用物品 基础职业
+~0x00000006 4~
+
+// 职业高级奖励文件名后缀
+~SDD~
+
+//TOB初始武器
+~*  *  *  BAG29 RING05 RING34 * BOOT04 AMUL26 BRAC16 BELT03 * * * POTN52,5 POTN10,5 POTN41,5 SW1H45 * SW1H75~
+
+// 选择职业按钮名称
+ SAY @2
+// 人物栏职业名称
+ SAY @3
+// 职业介绍
+ SAY @4
+
+//  复制 2AD 和 EFF 文件 
+COPY ~Shadow/2DA~ ~override~
+COPY ~Shadow/EFF~ ~override~
+
+// 复制SPL文件
+COPY ~Shadow\spl\spclsddc.spl~ ~override\spclsddc.spl~
+  SAY NAME1 @5
+  SAY NAME2 @5
+  SAY UNIDENTIFIED_DESC @6
+  SAY DESC @6
+
+COPY ~Shadow\spl\spclsdbd.spl~ ~override\spclsdbd.spl~
+  SAY NAME1 @7
+  SAY NAME2 @7
+  SAY UNIDENTIFIED_DESC @8
+  SAY DESC @8
+
+COPY ~Shadow\spl\spclsdfd.spl~ ~override\spclsdfd.spl~
+  SAY NAME1 @9
+  SAY NAME2 @9
+  SAY UNIDENTIFIED_DESC @10
+  SAY DESC @10
+
+COPY ~Shadow\spl\spcljfbf.spl~ ~override\spcljfbf.spl~
+  SAY NAME1 @11
+  SAY NAME2 @11
+  SAY UNIDENTIFIED_DESC @12
+  SAY DESC @12
+
+COPY ~Shadow\spl\spwihysf.spl~ ~override\spwihysf.spl~
+  SAY NAME1 @13
+  SAY NAME2 @13
+  SAY UNIDENTIFIED_DESC @14
+  SAY DESC @14
+
+COPY ~Shadow\spl\spclszyd.spl~ ~override\spclszyd.spl~
+  SAY NAME1 @15
+  SAY NAME2 @15
+  SAY UNIDENTIFIED_DESC @16
+  SAY DESC @16
+
+COPY ~Shadow\spl\spwibrzy.spl~ ~override\spwibrzy.spl~
+  SAY NAME1 @17
+  SAY NAME2 @17
+  SAY UNIDENTIFIED_DESC @18
+  SAY DESC @18
+
+COPY ~Shadow\spl\spinmh.spl~ ~override\spinmh.spl~
+  SAY NAME1 @19
+  SAY NAME2 @19
+  SAY UNIDENTIFIED_DESC @20
+  SAY DESC @20
+
+COPY ~Shadow\spl\spinays.spl~ ~override\spinays.spl~
+  SAY NAME1 @21
+  SAY NAME2 @21
+  SAY UNIDENTIFIED_DESC @22
+  SAY DESC @22
+
+COPY ~Shadow\spl\spcldxup.spl~ ~override\spcldxup.spl~
+
+COPY ~Shadow\spl\spclstdn.spl~ ~override\spclstdn.spl~
+
+COPY ~Shadow\spl\spcldwtp.spl~ ~override\spcldwtp.spl~
+
+COPY ~Shadow\spl\spclmjpm.spl~ ~override\spclmjpm.spl~
+
+COPY ~Shadow\spl\spclmxc.spl~ ~override\spclmxc.spl~
+COPY ~Shadow\spl\spcljnc.spl~ ~override\spcljnc.spl~
+COPY ~Shadow\spl\spcldmc.spl~ ~override\spcldmc.spl~
+
+COPY ~Shadow\spl\spclcdcp.spl~ ~override\spclcdcp.spl~
+  SAY NAME1 @23
+  SAY NAME2 @23
+  SAY UNIDENTIFIED_DESC @24
+  SAY DESC @24
+
+COPY ~Shadow\spl\spclgdcp.spl~ ~override\spclgdcp.spl~
+  SAY NAME1 @25
+  SAY NAME2 @25
+  SAY UNIDENTIFIED_DESC @26
+  SAY DESC @26
+
+COPY ~Shadow\spl\spclzmsd.spl~ ~override\spclzmsd.spl~
+  SAY NAME1 @27
+  SAY NAME2 @27
+  SAY UNIDENTIFIED_DESC @28
+  SAY DESC @28
+
+AT_INTERACTIVE_EXIT ~VIEW Shadow\readme.txt~
